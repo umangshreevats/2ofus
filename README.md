@@ -74,8 +74,15 @@ Understand new libraries that were used in the platform.
 
 Some images were taken from https://unsplash.com/
 
-I designed some images using canva
+For removing background: https://www.photoroom.com/tools/background-remover 
 
+To check asset authenticity: https://contentauthenticity.adobe.com/inspect
+
+Memories: https://unsplash.com/photos/a-pile-of-old-photos-and-postcards-sitting-on-top-of-each-other-P2aOvMMUJnY
+
+EnvelopeS: https://www.magnific.com/free-vector/love-message-envelopes-set_370012198.htm#fromView=keyword&page=1&position=3&uuid=e052fd28-5ca0-430b-b8d7-5c597aabba52&track=ais_hybrid&query=Pink+envelope
+
+Connecting Hearts: https://www.magnific.com/free-photo/view-red-thread-with-heart-shape_34136582.htm#fromView=keyword&page=1&position=4&uuid=149ff070-51ae-44bf-9fc6-146ea82b2b81&track=ais_hybrid&query=String+tied+into+heart
 
 ## Tech Stack
 Next.js, Typescript, Tailwind CSS, Supabase
